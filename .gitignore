@@ -1,0 +1,18 @@
+# Python 教学代码仓库 · 忽略名单
+# 说明：写在这里的文件/文件夹，Git 会当作不存在，不再提示、也不会被提交
+
+# 1) 练习时 clone 留下的两个独立仓库，不属于本仓库
+MachineLearning/
+Python/
+
+# 2) Python 运行时产生的缓存，没必要上传
+__pycache__/
+*.py[cod]
+
+# 3) 虚拟环境（本项目如果用了 venv）
+.venv/
+venv/
+
+# 4) 系统自动生成的文件
+.DS_Store
+Thumbs.db
